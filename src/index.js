@@ -2,7 +2,31 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
-import reportWebVitals from './reportWebVitals';
+
+// Add structured data for SEO
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Simphiwe Mvumvu",
+  "jobTitle": "Junior Frontend Developer",
+  "url": "https://codewithconviction.com",
+  "sameAs": [
+    "https://github.com/simphiwemvumvu",
+    "https://linkedin.com/in/simphiwemvumvu",
+    "https://twitter.com/simphiwemvumvu"
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Code With Conviction"
+  },
+  "description": "Junior Frontend Developer specializing in React ecosystems, Angular, Node.js, performance optimization, and scalable architecture."
+};
+
+// Inject structured data into the document head
+const script = document.createElement('script');
+script.type = 'application/ld+json';
+script.text = JSON.stringify(structuredData);
+document.head.appendChild(script);
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -10,8 +34,3 @@ root.render(
     <App />
   </React.StrictMode>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
