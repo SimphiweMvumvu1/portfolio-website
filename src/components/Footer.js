@@ -75,7 +75,7 @@ const Footer = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
             >
               <h4>Navigation</h4>
-              <ul role="list">
+              <ul>
                 {quickLinks.map(link => (
                   <li key={link.name}>
                     <a href={link.href}>{link.name}</a>
@@ -91,7 +91,7 @@ const Footer = () => {
               transition={{ duration: 0.6, delay: 0.2 }}
             >
               <h4>Services</h4>
-              <ul role="list">
+              <ul>
                 {services.map(service => (
                   <li key={service.name}>
                     <a href={service.href}>{service.name}</a>
@@ -107,7 +107,7 @@ const Footer = () => {
               transition={{ duration: 0.6, delay: 0.3 }}
             >
               <h4>Resources</h4>
-              <ul role="list">
+              <ul>
                 {resources.map(resource => (
                   <li key={resource.name}>
                     <a 
