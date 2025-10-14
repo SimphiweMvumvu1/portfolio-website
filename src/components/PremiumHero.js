@@ -18,7 +18,7 @@ const PremiumHero = () => {
       setTextIndex((prev) => (prev + 1) % rotatingTexts.length);
     }, 3000);
     return () => clearInterval(interval);
-  }, []);
+  }, [rotatingTexts.length]);
 
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);

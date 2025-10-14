@@ -110,7 +110,7 @@ const AdvanceHeader = ({ activeSection, setActiveSection }) => {
               aria-label="Mobile menu"
             >
               {navItems.map((item) => (
-                <a
+                <button
                   key={item.id}
                   className={`mobile-nav-item ${activeSection === item.id ? 'active' : ''}`}
                   onClick={() => scrollToSection(item.id)}
@@ -120,7 +120,7 @@ const AdvanceHeader = ({ activeSection, setActiveSection }) => {
                   onKeyPress={(e) => e.key === 'Enter' && scrollToSection(item.id)}
                 >
                   {item.label}
-                </a>
+                </button>
               ))}
             </motion.div>
           </>
